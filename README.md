@@ -16,7 +16,7 @@
 
 Estudiante de **Ingeniería de Sistemas** en la Universidad Nacional de Cañete, interesado en el desarrollo de software, diseño de bases de datos y soluciones tecnológicas aplicadas a procesos empresariales.
 
-Cuento con experiencia práctica en el desarrollo individual de aplicaciones web, desde el análisis de requerimientos y modelado de datos hasta la implementación del backend, frontend e integración de servicios.
+Cuento con experiencia práctica independiente en el desarrollo de aplicaciones web, desde el análisis de requerimientos y modelado de datos hasta la implementación del backend, frontend e integración de servicios.
 
 Me interesa seguir fortaleciendo mis conocimientos en ingeniería de software, desarrollo web, bases de datos y tecnologías cloud, mediante el aprendizaje continuo y la resolución de problemas reales.
 
@@ -26,13 +26,12 @@ Me interesa seguir fortaleciendo mis conocimientos en ingeniería de software, d
 - Diseño y gestión de bases de datos relacionales.
 - Desarrollo e integración de API REST.
 - Automatización e inteligencia artificial aplicada.
-- Análisis y optimización de procesos empresariales.
 
 ## 🌐 Redes y contacto
 
 [![GitHub](https://img.shields.io/badge/GitHub-DanielMesias0602-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DanielMesias0602)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Mesias-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-mesias-de-la-cruz)
-[![Gmail](https://img.shields.io/badge/Gmail-danielmesias0602-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielmesias0602@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-danielmesias060222-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielmesias060222@gmail.com)
 
 # 💻 Tecnologías y herramientas
 
@@ -81,7 +80,7 @@ Universidad Nacional de Cañete (UNDC) · Estudiante de pregrado
 
 ## 📫 Contacto
 
-- ✉️ Correo: **danielmesias0602@gmail.com**
+- ✉️ Correo: **danielmesias060222@gmail.com**
 - 🐙 GitHub: [DanielMesias0602](https://github.com/DanielMesias0602)
 - 💼 LinkedIn: [daniel-mesias-de-la-cruz](https://www.linkedin.com/in/daniel-mesias-de-la-cruz)
 
