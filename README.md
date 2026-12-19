@@ -7,29 +7,34 @@
 
 <br/>
 
-<!-- Ilustración SVG (nítida, sin cuadrículas, se adapta a modo claro/oscuro) -->
-<img src="./assets/dev.svg" width="340" alt="Desarrollador trabajando en su laptop" />
+<!-- Ilustración -->
+<img src="./perfil.png" width="340" alt="Desarrollador trabajando en su laptop" />
 
 </div>
 
 # 💫 Sobre mí
 
-Estudiante de **Ingeniería de Sistemas** en la Universidad Nacional de Cañete (UNDC), interesado en el desarrollo de software, el diseño de bases de datos y soluciones tecnológicas aplicadas a procesos empresariales.
+Estudiante de **Ingeniería de Sistemas** en la Universidad Nacional de Cañete, interesado en el desarrollo de software, diseño de bases de datos y soluciones tecnológicas aplicadas a procesos empresariales.
 
-Cuento con experiencia práctica en el desarrollo individual de aplicaciones web, desde el análisis de requerimientos y modelado de datos, hasta la implementación del backend, frontend e integración de servicios.
+Cuento con experiencia práctica en el desarrollo individual de aplicaciones web, desde el análisis de requerimientos y modelado de datos hasta la implementación del backend, frontend e integración de servicios.
 
-🔭 **Actualmente trabajando en:** aplicaciones web Full Stack e integración de servicios con IA (OCR y APIs).  
-👯 **Busco colaborar en:** proyectos Full Stack, Backend y Bases de Datos.  
-🌱 **Aprendiendo:** React, Docker y tecnologías cloud (Oracle Cloud Infrastructure).  
-💬 **Pregúntame sobre:** Java, Python, JavaScript, PHP, PostgreSQL, MySQL, Oracle, Node.js, Express y Flask.  
-⚡ **Dato curioso:** me encanta transformar procesos manuales en soluciones automatizadas.
+Me interesa seguir fortaleciendo mis conocimientos en ingeniería de software, desarrollo web, bases de datos y tecnologías cloud, mediante el aprendizaje continuo y la resolución de problemas reales.
+
+## 🎯 Áreas de interés
+
+- Desarrollo web Full Stack.
+- Diseño y gestión de bases de datos relacionales.
+- Desarrollo e integración de API REST.
+- Automatización e inteligencia artificial aplicada.
+- Análisis y optimización de procesos empresariales.
 
 ## 🌐 Redes y contacto
 
 [![GitHub](https://img.shields.io/badge/GitHub-DanielMesias0602-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DanielMesias0602)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Mesias-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-mesias-de-la-cruz)
 [![Gmail](https://img.shields.io/badge/Gmail-danielmesias0602-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielmesias0602@gmail.com)
 
-# 💻 Tech Stack
+# 💻 Tecnologías y herramientas
 
 **Lenguajes**
 
@@ -74,9 +79,14 @@ Cuento con experiencia práctica en el desarrollo individual de aplicaciones web
 **Ingeniería de Sistemas**  
 Universidad Nacional de Cañete (UNDC) · Estudiante de pregrado
 
+## 📫 Contacto
+
+- ✉️ Correo: **danielmesias0602@gmail.com**
+- 🐙 GitHub: [DanielMesias0602](https://github.com/DanielMesias0602)
+- 💼 LinkedIn: [daniel-mesias-de-la-cruz](https://www.linkedin.com/in/daniel-mesias-de-la-cruz)
+
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=DanielMesias0602&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=DanielMesias0602&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=DanielMesias0602&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
